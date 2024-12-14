@@ -1,1 +1,1 @@
-Welcome to the KnowledgeBase wiki!
+Различные инструкции, связанные с установкой, настройкой и использованием MS Visual Studio.
